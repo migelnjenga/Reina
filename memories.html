@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d17">
+  <title>Our Little Universe | Reina ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <nav class="nav"><a class="brand" href="index.html">R<span>♡</span></a><div class="nav-links"><a href="index.html">Home</a><a href="letter.html">A little letter</a><a class="active" href="memories.html">Our moments</a></div><span class="nav-note">MADE WITH LOVE</span></nav>
+  <main class="subpage memories-page">
+    <div class="section-kicker">A UNIVERSE OF LITTLE THINGS · 03</div>
+    <header class="sub-hero"><p class="script">The moments I'd keep forever</p><h1>Our little <em>universe.</em></h1><p class="hero-copy">A space for the smiles, memories, and moments that belong to us.</p></header>
+    <section class="memory-grid">
+      <div class="memory-card memory-photo"><img src="images/memory-1.webp" alt="Rey and Reina sharing a close, happy moment"><div class="photo-overlay"><span>JUST US, IN OUR LITTLE WORLD ♡</span></div></div>
+      <div class="memory-card memory-note"><span class="memory-icon">☾</span><h2>The little things</h2><p>The random laughs, the long conversations, the quiet comfort of simply being together. These are the things I treasure.</p><small>THE DETAILS THAT MEAN EVERYTHING</small></div>
+      <div class="memory-card memory-note blue-note"><span class="memory-icon">✧</span><h2>My favourite view</h2><p>It's not a place. It's the happiness on your face when you're genuinely being yourself.</p><small>STILL MY FAVOURITE</small></div>
+      <div class="memory-card memory-photo"><img src="images/memory-2.webp" alt="Rey and Reina embracing outdoors"><div class="photo-overlay"><span>MY KADOLI, MY FAVOURITE PERSON ♡</span></div></div>
+    </section>
+    <section class="love-jar-section">
+      <div class="section-kicker">A LITTLE JAR, A LOT OF LOVE · 04</div>
+      <p class="script">For the days you need a reminder...</p>
+      <h2>Open a little <em>love.</em></h2>
+      <p class="jar-intro">Inside this jar are tiny reminders from your Rey. Pick one whenever you need a smile, Kadoli. ♡</p>
+      <div class="jar-wrap">
+        <div class="jar-lid"></div>
+        <div class="jar" aria-label="A jar filled with love notes">
+          <span class="jar-note n1">♡</span><span class="jar-note n2">✧</span><span class="jar-note n3">R</span>
+          <span class="jar-note n4">♡</span><span class="jar-note n5">✦</span><span class="jar-note n6">R</span>
+        </div>
+      </div>
+      <button class="primary-btn jar-button" id="openJar" type="button">Pick a love note <span>♡</span></button>
+      <div class="love-note-output" id="loveNote" aria-live="polite">Your little note is waiting here...</div>
+      <p class="jar-sign">With love, Rey ♡</p>
+    </section>
+
+    <section class="closing">
+      <div class="closing-heart">♡</div>
+      <h2>Here's to more <em>beautiful tomorrows.</em></h2>
+      <p>More memories to make, more places to see, more reasons to laugh, and more moments where you know how loved you are.</p>
+      <p class="script closing-script">Happy birthday, Reina.</p>
+      <a class="primary-btn" href="index.html">Back to the beginning <span>↗</span></a>
+    </section>
+  </main>
+  <footer><span>FOR REINA, ALWAYS ♡</span><span>ONE OF ONE. NEVER REPLACEABLE.</span></footer>
+  <script>
+    const loveNotes = [
+      "Reina, you are not hard to love. You are a gift to be grateful for.",
+      "If I could choose my favourite place, it would be anywhere I get to see you smile.",
+      "Kadoli, never forget how precious you are. The world is brighter with you in it.",
+      "You make ordinary days feel like something worth remembering.",
+      "I hope you see yourself through my eyes, even for just a moment. You are amazing.",
+      "No matter how busy life gets, there will always be a little corner of my heart cheering for you.",
+      "Your laugh is one of my favourite sounds. I hope today gives you a thousand reasons to use it.",
+      "Reina, you deserve soft days, big dreams, peaceful nights and a love that feels safe.",
+      "A tiny reminder from Rey: I am proud of you, I appreciate you, and I am lucky to know you.",
+      "If today feels cloudy, borrow a little sunshine from this note. You are deeply special."
+    ];
+    const jarButton = document.getElementById('openJar');
+    if (jarButton) jarButton.addEventListener('click', () => {
+      const note = loveNotes[Math.floor(Math.random() * loveNotes.length)];
+      const output = document.getElementById('loveNote');
+      output.textContent = note;
+      output.classList.remove('note-pop');
+      void output.offsetWidth;
+      output.classList.add('note-pop');
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
